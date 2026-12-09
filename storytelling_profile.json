@@ -14,5 +14,30 @@
   "watermark": "@mariehutson",
   "original_audio_volume": 0.16,
   "voiceover_volume": 1.28,
-  "style": "Read aloud in an energetic, upbeat, fun-loving woman's voice with brisk sports-commentator excitement for a backyard challenge:"
+  "style": "Read aloud in an energetic, upbeat, fun-loving woman's voice with brisk sports-commentator excitement for a backyard challenge:",
+  "visual": {
+    "style_label": "Clean Underline \u2022 Liberation Sans Orange (Mid-Lower)",
+    "caption_mode": "clean_underline",
+    "font_name": "Liberation Sans",
+    "font_size": 58,
+    "primary_color": "&H00FFFFFF&",
+    "highlight_color": "&H0000A5FF&",
+    "outline_color": "&H00000000&",
+    "bold": true,
+    "italic": false,
+    "border_style": 1,
+    "outline": 5,
+    "shadow": 2,
+    "alignment": 2,
+    "margin_v": 520,
+    "margin_lr": 85,
+    "text_case": "upper",
+    "words_per_chunk": 3,
+    "max_chars": 21,
+    "watermark": "@mariehutson",
+    "wm_align": 7,
+    "wm_margin_v": 140,
+    "wm_margin_lr": 55,
+    "wm_size": 30
+  }
 }
