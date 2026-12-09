@@ -1,0 +1,18 @@
+{
+  "enabled": true,
+  "channel_num": 7,
+  "name": "Marie Hutson",
+  "niche": "Kids Fun & Obstacle Challenges",
+  "voice": "Kore",
+  "gender": "Female",
+  "pitch": 1.02,
+  "tempo": 1.07,
+  "studio_eq": true,
+  "color": "&H0000A5FF&",
+  "color_name": "Bright Orange",
+  "font_size": 60,
+  "watermark": "@mariehutson",
+  "original_audio_volume": 0.16,
+  "voiceover_volume": 1.28,
+  "style": "Read aloud in an energetic, upbeat, fun-loving woman's voice with brisk sports-commentator excitement for a backyard challenge:"
+}
